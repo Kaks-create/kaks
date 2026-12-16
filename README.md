@@ -1,2 +1,0 @@
-# kaks
-My portfolio
